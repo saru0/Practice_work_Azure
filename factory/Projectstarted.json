@@ -1,0 +1,16 @@
+{
+	"name": "Projectstarted",
+	"properties": {
+		"trustModeClaimForMi": {
+			"value": "Disabled",
+			"editable": true,
+			"isExplicitlySet": false
+		}
+	},
+	"location": "eastus",
+	"identity": {
+		"type": "SystemAssigned",
+		"principalId": "7ef2c705-b20d-48cd-9144-8354a98298df",
+		"tenantId": "61db7dcc-31dc-46c8-8817-503208bab35f"
+	}
+}
