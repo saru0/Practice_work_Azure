@@ -75,7 +75,7 @@
 									"storeSettings": {
 										"type": "AzureBlobFSReadSettings",
 										"recursive": true,
-										"wildcardFolderPath": "person",
+										"wildcardFolderPath": "outgoing/person",
 										"wildcardFileName": {
 											"value": "@item().name",
 											"type": "Expression"
@@ -128,11 +128,13 @@
 			{
 				"name": "Validation1",
 				"type": "Validation",
+				"state": "Inactive",
+				"onInactiveMarkAs": "Succeeded",
 				"dependsOn": [],
 				"userProperties": [],
 				"typeProperties": {
 					"dataset": {
-						"referenceName": "summary",
+						"referenceName": "summar",
 						"type": "DatasetReference"
 					},
 					"timeout": "0.12:00:00",

@@ -68,7 +68,7 @@
 									"storeSettings": {
 										"type": "AzureBlobFSReadSettings",
 										"recursive": true,
-										"wildcardFolderPath": "production",
+										"wildcardFolderPath": "outgoing/production",
 										"wildcardFileName": {
 											"value": "@item().name\r\n",
 											"type": "Expression"
@@ -83,6 +83,7 @@
 									"type": "AzureSqlSink",
 									"writeBehavior": "insert",
 									"sqlWriterUseTableLock": false,
+									"tableOption": "autoCreate",
 									"disableMetricsCollection": false
 								},
 								"enableStaging": false,
@@ -139,7 +140,7 @@
 									"storeSettings": {
 										"type": "AzureBlobFSReadSettings",
 										"recursive": true,
-										"wildcardFolderPath": "production",
+										"wildcardFolderPath": "outgoing/production",
 										"wildcardFileName": {
 											"value": "@item().name",
 											"type": "Expression"

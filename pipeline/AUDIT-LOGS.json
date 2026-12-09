@@ -68,7 +68,7 @@
 									"storeSettings": {
 										"type": "AzureBlobFSReadSettings",
 										"recursive": true,
-										"wildcardFolderPath": "production",
+										"wildcardFolderPath": "outgoing/production",
 										"wildcardFileName": {
 											"value": "@item().name",
 											"type": "Expression"
@@ -104,11 +104,11 @@
 							],
 							"outputs": [
 								{
-									"referenceName": "AzureSqlTable3",
+									"referenceName": "table_production",
 									"type": "DatasetReference",
 									"parameters": {
-										"tablename": {
-											"value": "@item().name",
+										"table_name": {
+											"value": "@item().name\r\n",
 											"type": "Expression"
 										}
 									}
@@ -197,7 +197,7 @@
 									"storeSettings": {
 										"type": "AzureBlobFSReadSettings",
 										"recursive": true,
-										"wildcardFolderPath": "production",
+										"wildcardFolderPath": "outgoing/production",
 										"wildcardFileName": {
 											"value": "@item().name",
 											"type": "Expression"

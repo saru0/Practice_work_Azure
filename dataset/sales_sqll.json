@@ -10,8 +10,8 @@
 		"typeProperties": {
 			"location": {
 				"type": "AzureBlobFSLocation",
-				"folderPath": "sales",
-				"fileSystem": "incoming"
+				"folderPath": "outgoing/sales",
+				"fileSystem": "containersaranya"
 			},
 			"columnDelimiter": ",",
 			"escapeChar": "\\",

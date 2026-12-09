@@ -10,8 +10,8 @@
 		"typeProperties": {
 			"location": {
 				"type": "AzureBlobFSLocation",
-				"folderPath": "person",
-				"fileSystem": "outgoing"
+				"folderPath": "outgoing/person",
+				"fileSystem": "containersaranya"
 			},
 			"columnDelimiter": ",",
 			"escapeChar": "\\",
