@@ -1,0 +1,16 @@
+{
+	"name": "technologia",
+	"properties": {
+		"trustModeClaimForMi": {
+			"value": "Disabled",
+			"editable": true,
+			"isExplicitlySet": false
+		}
+	},
+	"location": "centralindia",
+	"identity": {
+		"type": "SystemAssigned",
+		"principalId": "2a3f3824-f28c-4842-9801-c11fb1f2cbb7",
+		"tenantId": "af782b8c-aeb6-4fc7-b5a2-dc6d708ccc05"
+	}
+}
