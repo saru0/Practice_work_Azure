@@ -2,7 +2,7 @@
 	"name": "humanresource_sql_table",
 	"properties": {
 		"linkedServiceName": {
-			"referenceName": "LS_sqlAzure",
+			"referenceName": "LS_sqldatabase",
 			"type": "LinkedServiceReference"
 		},
 		"parameters": {
@@ -14,7 +14,7 @@
 		"type": "AzureSqlTable",
 		"schema": [],
 		"typeProperties": {
-			"schema": "Humanresources",
+			"schema": "Humanresouces",
 			"table": {
 				"value": "@dataset().tablename",
 				"type": "Expression"
