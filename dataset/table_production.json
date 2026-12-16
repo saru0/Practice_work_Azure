@@ -2,7 +2,7 @@
 	"name": "table_production",
 	"properties": {
 		"linkedServiceName": {
-			"referenceName": "LS_sqlAzure",
+			"referenceName": "LS_sqldatabase",
 			"type": "LinkedServiceReference"
 		},
 		"parameters": {
@@ -14,7 +14,7 @@
 		"type": "AzureSqlTable",
 		"schema": [],
 		"typeProperties": {
-			"schema": "production",
+			"schema": "Purchase",
 			"table": {
 				"value": "@dataset().table_name",
 				"type": "Expression"
