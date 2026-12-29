@@ -1,0 +1,51 @@
+{
+	"$schema": "https://schema.management.azure.com/schemas/2015-01-01/deploymentParameters.json#",
+	"contentVersion": "1.0.0.0",
+	"parameters": {
+		"factoryName": {
+			"value": "technologia"
+		},
+		"LS_gen2_accountKey": {
+			"value": ""
+		},
+		"LS_sqlAzure_password": {
+			"value": ""
+		},
+		"LS_sqldatabase_password": {
+			"value": ""
+		},
+		"LS_sqlserver_password": {
+			"value": ""
+		},
+		"LS_gen2_properties_typeProperties_url": {
+			"value": "https://datalakesupersaranya.dfs.core.windows.net/"
+		},
+		"LS_sqlAzure_properties_typeProperties_server": {
+			"value": "thisis3rd.database.windows.net"
+		},
+		"LS_sqlAzure_properties_typeProperties_database": {
+			"value": "complete"
+		},
+		"LS_sqlAzure_properties_typeProperties_userName": {
+			"value": "kamala"
+		},
+		"LS_sqldatabase_properties_typeProperties_server": {
+			"value": "thisis4th.database.windows.net"
+		},
+		"LS_sqldatabase_properties_typeProperties_database": {
+			"value": "Nostalgia"
+		},
+		"LS_sqldatabase_properties_typeProperties_userName": {
+			"value": "hushabba"
+		},
+		"LS_sqlserver_properties_typeProperties_server": {
+			"value": "thisis3rd.database.windows.net"
+		},
+		"LS_sqlserver_properties_typeProperties_database": {
+			"value": "complete"
+		},
+		"LS_sqlserver_properties_typeProperties_userName": {
+			"value": "kamala"
+		}
+	}
+}
